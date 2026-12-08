@@ -14,3 +14,5 @@ Mi nombre es Roly Anibal Quellca Hancco (frontend dev)
 | **2024** | maquetador web | 7 meses | S/ 1,080 / mes |
 | **2025** | Frontend Developer | 4 meses | S/ 1,150 / mes |
 | **2026** | Frontend Developer | 6 meses | S/ 800 / mes | actualidad
+
+2030 el retiro...
